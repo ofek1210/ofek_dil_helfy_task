@@ -1,0 +1,49 @@
+### alive check
+GET http://localhost:4000/
+
+
+### Get all tasks
+GET http://localhost:4000/api/tasks
+
+
+### Create a new task
+POST http://localhost:4000/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Learn React",
+  "description": "Practice React hooks and components",
+  "priority": "medium"
+}
+
+
+
+### Create task 
+POST http://localhost:4000/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Make a task",
+  "description": "This should return 201",
+  "priority": "low"
+}
+
+
+### Update task
+PUT http://localhost:4000/api/tasks/6
+Content-Type: application/json
+
+{
+  "title": "Updated Task 6",
+  "description": "Updated description for task 6",
+  "completed": true,
+  "priority": "high"
+}
+
+
+### Toggle task completion
+PATCH http://localhost:4000/api/tasks/1/toggle
+
+
+### Delete task
+DELETE http://localhost:4000/api/tasks/1
